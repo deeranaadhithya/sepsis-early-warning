@@ -1,0 +1,22 @@
+# Core data tools (you know these from CBSE IP)
+numpy
+pandas
+matplotlib
+
+# Machine learning
+scikit-learn      # models, splitting, metrics, calibration
+lightgbm          # stronger tree model (Phase 5)
+shap              # explains why the model raised an alarm (Phase 7)
+
+# Working environment
+jupyterlab        # notebooks for exploring
+ipykernel
+
+# Demo app (Phase 9)
+streamlit
+
+# Testing your code
+pytest
+
+# Trusted certificates for downloading the data
+certifi

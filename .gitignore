@@ -1,0 +1,15 @@
+# Python environment (each person makes their own)
+# .venv is a shortcut to .venv.nosync (the .nosync name stops iCloud syncing it)
+.venv
+.venv.nosync/
+__pycache__/
+.ipynb_checkpoints/
+
+# Data is downloaded by scripts/download_data.py, not stored in Git
+# data is a shortcut to data.nosync (kept out of iCloud too)
+data
+data.nosync/
+
+# Mac system files
+.DS_Store
+scripts/
